@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="93">
+    <author>jhome</author>
+    <version>1.9.2.0</version>
+    <title>
+        <en>Field Yield Forecast</en>
+    </title>
+    <description>
+        <en><![CDATA[Shows a HUD panel listing every field your farm owns. Select a field and a crop to see the projected yield, based on the field's measured size (including any ground you have added or removed) and its fertilizer, lime, plowing, weed, rolling and mulching state averaged across the field. Works on its own with the base game. Optional extras are picked up automatically when installed:
+- Precision Farming: its soil type, pH, nitrogen and seed rate yield replaces the base game bonus.
+- Crop Rotation: its yield bonus or penalty is included.
+- Row Crop System: the planted crop is found between the rows, and with Crop Rotation older than 1.0.1.3 the rotation bonus on row crops is left out, as it is at harvest.
+
+Controls (can be changed in the game's key binding menu):
+- Left Alt + Y: show / hide the panel
+- Left Alt + Up / Down: select field
+- Left Alt + M: show the mouse cursor, then click a field to select it, click the Crop line (left half = previous, right half = next) or use the mouse wheel. Drag the panel's title bar to move it, and drag its bottom-left corner (or scroll on the title bar) to resize it; position and size are remembered (console command fyfResetPosition puts them back)
+- Left Alt + Left / Right: select crop ("Planted crop" follows whatever is growing on the field)]]></en>
+    </description>
+    <iconFilename>icon_fieldYieldForecast.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FieldYieldForecast.lua"/>
+    </extraSourceFiles>
+
+    <actions>
+        <action name="FYF_TOGGLE" category="ONFOOT VEHICLE" axisType="HALF"/>
+        <action name="FYF_MOUSE" category="ONFOOT VEHICLE" axisType="HALF"/>
+        <action name="FYF_FIELD_NEXT" category="ONFOOT VEHICLE" axisType="HALF"/>
+        <action name="FYF_FIELD_PREV" category="ONFOOT VEHICLE" axisType="HALF"/>
+        <action name="FYF_CROP_NEXT" category="ONFOOT VEHICLE" axisType="HALF"/>
+        <action name="FYF_CROP_PREV" category="ONFOOT VEHICLE" axisType="HALF"/>
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="FYF_TOGGLE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_y"/>
+        </actionBinding>
+        <actionBinding action="FYF_MOUSE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_m"/>
+        </actionBinding>
+        <actionBinding action="FYF_FIELD_NEXT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down"/>
+        </actionBinding>
+        <actionBinding action="FYF_FIELD_PREV">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up"/>
+        </actionBinding>
+        <actionBinding action="FYF_CROP_NEXT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_right"/>
+        </actionBinding>
+        <actionBinding action="FYF_CROP_PREV">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_left"/>
+        </actionBinding>
+    </inputBinding>
+
+    <l10n>
+        <text name="input_FYF_TOGGLE">
+            <en>Yield Forecast: show/hide panel</en>
+        </text>
+        <text name="input_FYF_MOUSE">
+            <en>Yield Forecast: mouse cursor on/off</en>
+        </text>
+        <text name="input_FYF_FIELD_NEXT">
+            <en>Yield Forecast: next field</en>
+        </text>
+        <text name="input_FYF_FIELD_PREV">
+            <en>Yield Forecast: previous field</en>
+        </text>
+        <text name="input_FYF_CROP_NEXT">
+            <en>Yield Forecast: next crop</en>
+        </text>
+        <text name="input_FYF_CROP_PREV">
+            <en>Yield Forecast: previous crop</en>
+        </text>
+    </l10n>
+</modDesc>
