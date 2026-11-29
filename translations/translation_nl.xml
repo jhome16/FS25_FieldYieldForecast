@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="fyf_title" text="Opbrengstprognose - Eigen velden" />
+		<text name="fyf_noFields" text="Geen eigen velden" />
+		<text name="fyf_field" text="Veld %s" />
+		<text name="fyf_crop" text="Gewas" />
+		<text name="fyf_plantedCrop" text="Gezaaid gewas" />
+		<text name="fyf_onFieldNow" text="Nu op het veld" />
+		<text name="fyf_nothingPlanted" text="Niets gezaaid" />
+		<text name="fyf_readyToHarvest" text="%s - klaar om te oogsten" />
+		<text name="fyf_growth" text="%s - groei %d/%d" />
+		<text name="fyf_fieldSize" text="Veldgrootte" />
+		<text name="fyf_mapSize" text="(grootte volgens kaart)" />
+		<text name="fyf_measured" text="(gemeten)" />
+		<text name="fyf_mapArea" text="(kaart %s)" />
+		<text name="fyf_projectedYield" text="Verwachte opbrengst" />
+		<text name="fyf_projectedCrop" text="Verwacht: %s" />
+		<text name="fyf_perArea" text="Per %s" />
+		<text name="fyf_precisionFarming" text="Precision Farming" />
+		<text name="fyf_pfExpected" text="%d%% verwacht" />
+		<text name="fyf_pfPotential" text="(potentieel %d%%)" />
+		<text name="fyf_pfNotRead" text="niet uit te lezen - basisbonus getoond" />
+		<text name="fyf_yieldBonus" text="Opbrengstbonus" />
+		<text name="fyf_ofMax" text="van max. +%d%%" />
+		<text name="fyf_bonusUnknown" text="onbekend (basisopbrengst getoond)" />
+		<text name="fyf_cropRotation" text="Vruchtwisseling" />
+		<text name="fyf_rotationLost" text="+%d%% verloren door Row Crop System" />
+		<text name="fyf_measuring" text="meten..." />
+		<text name="fyf_calibrated" text="Gekalibreerd" />
+		<text name="fyf_calibratedValue" text="x%.3f uit je oogsten" />
+		<text name="fyf_pickCrop" text="kies een gewas (Alt+Links/Rechts)" />
+		<text name="fyf_hintKeys" text="Alt+Omhoog/Omlaag: veld   Alt+Links/Rechts: gewas   Alt+M: muis" />
+		<text name="fyf_hintMouse" text="Sleep titel: verplaatsen  |  Sleep hoek of scroll op titel: grootte  |  Alt+M: klaar" />
+		<text name="input_FYF_TOGGLE" text="Opbrengstprognose: paneel tonen/verbergen" />
+		<text name="input_FYF_MOUSE" text="Opbrengstprognose: muiscursor aan/uit" />
+		<text name="input_FYF_FIELD_NEXT" text="Opbrengstprognose: volgend veld" />
+		<text name="input_FYF_FIELD_PREV" text="Opbrengstprognose: vorig veld" />
+		<text name="input_FYF_CROP_NEXT" text="Opbrengstprognose: volgend gewas" />
+		<text name="input_FYF_CROP_PREV" text="Opbrengstprognose: vorig gewas" />
+	</texts>
+</l10n>

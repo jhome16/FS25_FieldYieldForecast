@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="fyf_title" text="Previsão de produtividade - Campos próprios" />
+		<text name="fyf_noFields" text="Nenhum campo próprio" />
+		<text name="fyf_field" text="Campo %s" />
+		<text name="fyf_crop" text="Cultura" />
+		<text name="fyf_plantedCrop" text="Cultura plantada" />
+		<text name="fyf_onFieldNow" text="No campo agora" />
+		<text name="fyf_nothingPlanted" text="Nada plantado" />
+		<text name="fyf_readyToHarvest" text="%s - pronto para colher" />
+		<text name="fyf_growth" text="%s - crescimento %d/%d" />
+		<text name="fyf_fieldSize" text="Tamanho do campo" />
+		<text name="fyf_mapSize" text="(tamanho do mapa)" />
+		<text name="fyf_measured" text="(medido)" />
+		<text name="fyf_mapArea" text="(mapa %s)" />
+		<text name="fyf_projectedYield" text="Produtividade prevista" />
+		<text name="fyf_projectedCrop" text="Previsto: %s" />
+		<text name="fyf_perArea" text="Por %s" />
+		<text name="fyf_precisionFarming" text="Precision Farming" />
+		<text name="fyf_pfExpected" text="%d%% esperado" />
+		<text name="fyf_pfPotential" text="(potencial %d%%)" />
+		<text name="fyf_pfNotRead" text="não foi possível ler - bônus base mostrado" />
+		<text name="fyf_yieldBonus" text="Bônus de produtividade" />
+		<text name="fyf_ofMax" text="de máx. +%d%%" />
+		<text name="fyf_bonusUnknown" text="desconhecido (produtividade base mostrada)" />
+		<text name="fyf_cropRotation" text="Rotação de culturas" />
+		<text name="fyf_rotationLost" text="+%d%% perdido pelo Row Crop System" />
+		<text name="fyf_measuring" text="medindo..." />
+		<text name="fyf_calibrated" text="Calibrado" />
+		<text name="fyf_calibratedValue" text="x%.3f das suas colheitas" />
+		<text name="fyf_pickCrop" text="escolha uma cultura (Alt+Esquerda/Direita)" />
+		<text name="fyf_hintKeys" text="Alt+Cima/Baixo: campo   Alt+Esquerda/Direita: cultura   Alt+M: mouse" />
+		<text name="fyf_hintMouse" text="Arraste o título: mover  |  Arraste o canto ou role no título: tamanho  |  Alt+M: pronto" />
+		<text name="input_FYF_TOGGLE" text="Previsão de produtividade: mostrar/ocultar painel" />
+		<text name="input_FYF_MOUSE" text="Previsão de produtividade: cursor do mouse" />
+		<text name="input_FYF_FIELD_NEXT" text="Previsão de produtividade: próximo campo" />
+		<text name="input_FYF_FIELD_PREV" text="Previsão de produtividade: campo anterior" />
+		<text name="input_FYF_CROP_NEXT" text="Previsão de produtividade: próxima cultura" />
+		<text name="input_FYF_CROP_PREV" text="Previsão de produtividade: cultura anterior" />
+	</texts>
+</l10n>

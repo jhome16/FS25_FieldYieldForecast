@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="fyf_title" text="Previsión de rendimiento - Campos propios" />
+		<text name="fyf_noFields" text="No tienes campos" />
+		<text name="fyf_field" text="Campo %s" />
+		<text name="fyf_crop" text="Cultivo" />
+		<text name="fyf_plantedCrop" text="Cultivo sembrado" />
+		<text name="fyf_onFieldNow" text="En el campo" />
+		<text name="fyf_nothingPlanted" text="Nada sembrado" />
+		<text name="fyf_readyToHarvest" text="%s - listo para cosechar" />
+		<text name="fyf_growth" text="%s - crecimiento %d/%d" />
+		<text name="fyf_fieldSize" text="Tamaño del campo" />
+		<text name="fyf_mapSize" text="(tamaño del mapa)" />
+		<text name="fyf_measured" text="(medido)" />
+		<text name="fyf_mapArea" text="(mapa %s)" />
+		<text name="fyf_projectedYield" text="Rendimiento previsto" />
+		<text name="fyf_projectedCrop" text="Previsto: %s" />
+		<text name="fyf_perArea" text="Por %s" />
+		<text name="fyf_precisionFarming" text="Precision Farming" />
+		<text name="fyf_pfExpected" text="%d%% esperado" />
+		<text name="fyf_pfPotential" text="(potencial %d%%)" />
+		<text name="fyf_pfNotRead" text="no se pudo leer - se muestra la bonificación base" />
+		<text name="fyf_yieldBonus" text="Bonificación de rendimiento" />
+		<text name="fyf_ofMax" text="de máx. +%d%%" />
+		<text name="fyf_bonusUnknown" text="desconocido (rendimiento base)" />
+		<text name="fyf_cropRotation" text="Rotación de cultivos" />
+		<text name="fyf_rotationLost" text="+%d%% perdido por Row Crop System" />
+		<text name="fyf_measuring" text="midiendo..." />
+		<text name="fyf_calibrated" text="Calibrado" />
+		<text name="fyf_calibratedValue" text="x%.3f según tus cosechas" />
+		<text name="fyf_pickCrop" text="elige un cultivo (Alt+Izq./Der.)" />
+		<text name="fyf_hintKeys" text="Alt+Arriba/Abajo: campo   Alt+Izq./Der.: cultivo   Alt+M: ratón" />
+		<text name="fyf_hintMouse" text="Arrastra el título: mover  |  Arrastra la esquina o desplaza en el título: tamaño  |  Alt+M: listo" />
+		<text name="input_FYF_TOGGLE" text="Previsión de rendimiento: mostrar/ocultar panel" />
+		<text name="input_FYF_MOUSE" text="Previsión de rendimiento: cursor del ratón" />
+		<text name="input_FYF_FIELD_NEXT" text="Previsión de rendimiento: campo siguiente" />
+		<text name="input_FYF_FIELD_PREV" text="Previsión de rendimiento: campo anterior" />
+		<text name="input_FYF_CROP_NEXT" text="Previsión de rendimiento: cultivo siguiente" />
+		<text name="input_FYF_CROP_PREV" text="Previsión de rendimiento: cultivo anterior" />
+	</texts>
+</l10n>

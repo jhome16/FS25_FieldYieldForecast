@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="fyf_title" text="Yield Forecast - Owned Fields" />
+		<text name="fyf_noFields" text="No owned fields" />
+		<text name="fyf_field" text="Field %s" />
+		<text name="fyf_crop" text="Crop" />
+		<text name="fyf_plantedCrop" text="Planted crop" />
+		<text name="fyf_onFieldNow" text="On field now" />
+		<text name="fyf_nothingPlanted" text="Nothing planted" />
+		<text name="fyf_readyToHarvest" text="%s - ready to harvest" />
+		<text name="fyf_growth" text="%s - growth %d/%d" />
+		<text name="fyf_fieldSize" text="Field size" />
+		<text name="fyf_mapSize" text="(map size)" />
+		<text name="fyf_measured" text="(measured)" />
+		<text name="fyf_mapArea" text="(map %s)" />
+		<text name="fyf_projectedYield" text="Projected yield" />
+		<text name="fyf_projectedCrop" text="Projected %s" />
+		<text name="fyf_perArea" text="Per %s" />
+		<text name="fyf_precisionFarming" text="Precision Farming" />
+		<text name="fyf_pfExpected" text="%d%% expected" />
+		<text name="fyf_pfPotential" text="(potential %d%%)" />
+		<text name="fyf_pfNotRead" text="could not read - base bonus shown" />
+		<text name="fyf_yieldBonus" text="Yield bonus" />
+		<text name="fyf_ofMax" text="of max +%d%%" />
+		<text name="fyf_bonusUnknown" text="unknown (base yield shown)" />
+		<text name="fyf_cropRotation" text="Crop rotation" />
+		<text name="fyf_rotationLost" text="+%d%% lost to Row Crop System" />
+		<text name="fyf_measuring" text="measuring..." />
+		<text name="fyf_calibrated" text="Calibrated" />
+		<text name="fyf_calibratedValue" text="x%.3f from your harvests" />
+		<text name="fyf_pickCrop" text="pick a crop (Alt+Left/Right)" />
+		<text name="fyf_hintKeys" text="Alt+Up/Down: field   Alt+Left/Right: crop   Alt+M: mouse" />
+		<text name="fyf_hintMouse" text="Drag title: move  |  Drag corner or scroll title: size  |  Alt+M: done" />
+		<text name="input_FYF_TOGGLE" text="Yield Forecast: show/hide panel" />
+		<text name="input_FYF_MOUSE" text="Yield Forecast: mouse cursor on/off" />
+		<text name="input_FYF_FIELD_NEXT" text="Yield Forecast: next field" />
+		<text name="input_FYF_FIELD_PREV" text="Yield Forecast: previous field" />
+		<text name="input_FYF_CROP_NEXT" text="Yield Forecast: next crop" />
+		<text name="input_FYF_CROP_PREV" text="Yield Forecast: previous crop" />
+	</texts>
+</l10n>
