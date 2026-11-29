@@ -15,8 +15,8 @@
 The mod works on its own with the base game. These mods are picked up automatically when installed:
 
 - **Precision Farming:** its soil type, pH, nitrogen and seed rate yield replaces the base game bonus.
-- **Crop Rotation:** its yield bonus or penalty is included.
-- **Row Crop System:** the planted crop is found between the rows. With Crop Rotation older than 1.0.1.3, the rotation bonus on row crops is left out, as it is at harvest.
+- **Crop Rotation** (1.0.1.0 from ModHub): its yield bonus or penalty for the planted crop is included, worked out the same way the game does at harvest.
+- **Row Crop System:** the planted crop is found between the rows. When it is used with Crop Rotation, the game drops Crop Rotation's bonus on row crops at harvest, so the forecast leaves it out too and the panel shows how much was lost, for example "+5% lost to Row Crop System". Penalties still count, and crops that are not row crops keep the full bonus.
 
 ## Keys
 
