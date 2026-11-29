@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="fyf_title" text="Prognoza plonów - Własne pola" />
+		<text name="fyf_noFields" text="Brak własnych pól" />
+		<text name="fyf_field" text="Pole %s" />
+		<text name="fyf_crop" text="Uprawa" />
+		<text name="fyf_plantedCrop" text="Obecna uprawa" />
+		<text name="fyf_onFieldNow" text="Na polu" />
+		<text name="fyf_nothingPlanted" text="Nic nie zasiano" />
+		<text name="fyf_readyToHarvest" text="%s - gotowe do zbioru" />
+		<text name="fyf_growth" text="%s - wzrost %d/%d" />
+		<text name="fyf_fieldSize" text="Wielkość pola" />
+		<text name="fyf_mapSize" text="(wielkość z mapy)" />
+		<text name="fyf_measured" text="(zmierzona)" />
+		<text name="fyf_mapArea" text="(mapa %s)" />
+		<text name="fyf_projectedYield" text="Prognozowany plon" />
+		<text name="fyf_projectedCrop" text="Prognoza: %s" />
+		<text name="fyf_perArea" text="Na %s" />
+		<text name="fyf_precisionFarming" text="Precision Farming" />
+		<text name="fyf_pfExpected" text="%d%% oczekiwane" />
+		<text name="fyf_pfPotential" text="(potencjał %d%%)" />
+		<text name="fyf_pfNotRead" text="brak odczytu - pokazano bonus bazowy" />
+		<text name="fyf_yieldBonus" text="Bonus plonu" />
+		<text name="fyf_ofMax" text="z maks. +%d%%" />
+		<text name="fyf_bonusUnknown" text="nieznany (pokazano plon bazowy)" />
+		<text name="fyf_cropRotation" text="Płodozmian" />
+		<text name="fyf_rotationLost" text="+%d%% utracone przez Row Crop System" />
+		<text name="fyf_measuring" text="pomiar..." />
+		<text name="fyf_calibrated" text="Skalibrowano" />
+		<text name="fyf_calibratedValue" text="x%.3f z twoich zbiorów" />
+		<text name="fyf_pickCrop" text="wybierz uprawę (Alt+Lewo/Prawo)" />
+		<text name="fyf_hintKeys" text="Alt+Góra/Dół: pole   Alt+Lewo/Prawo: uprawa   Alt+M: mysz" />
+		<text name="fyf_hintMouse" text="Przeciągnij tytuł: przesuń  |  Przeciągnij róg lub przewiń tytuł: rozmiar  |  Alt+M: gotowe" />
+		<text name="input_FYF_TOGGLE" text="Prognoza plonów: pokaż/ukryj panel" />
+		<text name="input_FYF_MOUSE" text="Prognoza plonów: kursor myszy" />
+		<text name="input_FYF_FIELD_NEXT" text="Prognoza plonów: następne pole" />
+		<text name="input_FYF_FIELD_PREV" text="Prognoza plonów: poprzednie pole" />
+		<text name="input_FYF_CROP_NEXT" text="Prognoza plonów: następna uprawa" />
+		<text name="input_FYF_CROP_PREV" text="Prognoza plonów: poprzednia uprawa" />
+	</texts>
+</l10n>
