@@ -49,3 +49,10 @@ Calibrations are saved in `modSettings/FS25_FieldYieldForecast.xml`. `fyfResetPo
 3. Start the game and enable the mod in your savegame.
 
 Do not use "Code > Download ZIP" on this page. That zip has an extra folder level and the game will not load it.
+
+<img width="3840" height="2160" alt="YF_2" src="https://github.com/user-attachments/assets/45901c04-b0d3-4417-a706-78db68451280" />
+
+<img width="3840" height="2160" alt="YF_1" src="https://github.com/user-attachments/assets/f6a1e6aa-833a-4fa8-bee4-fa9cd9d30326" />
+
+
+
